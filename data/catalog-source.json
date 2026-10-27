@@ -1,0 +1,10 @@
+{
+  "chart": "IMDb Top 250, first 100 entries",
+  "chartSnapshot": "August 20, 2025 09:42 AM UTC",
+  "chartSource": "https://raw.githubusercontent.com/sharmadhiraj/free-json-datasets/master/docs/sports-entertainment/imdb_top_movies.json",
+  "metadataSource": "https://quantavil.github.io/imdb-dataset/titles.json.gz",
+  "metadataUpdated": "2026-09-14 16:03:26",
+  "importedAt": "2026-10-27T10:35:20.014Z",
+  "count": 100,
+  "notice": "Archived chart snapshot, not a verified live ranking. Metadata courtesy of IMDb. Educational, non-commercial demo. Screening inventory is fictional."
+}

@@ -1,0 +1,1859 @@
+[
+  {
+    "id": "tt0111161",
+    "rank": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "rating": 9.3,
+    "votes": 3086121,
+    "runtime": 142,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A banker convicted of uxoricide forms a friendship over a quarter century with a hardened convict, while maintaining his innocence and trying to remain hopeful through simple compassion.",
+    "cast": "Tim Robbins, Morgan Freeman",
+    "imdbUrl": "https://www.imdb.com/title/tt0111161/"
+  },
+  {
+    "id": "tt0068646",
+    "rank": 2,
+    "title": "The Godfather",
+    "year": 1972,
+    "rating": 9.2,
+    "votes": 2151993,
+    "runtime": 175,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+    "cast": "Marlon Brando, Al Pacino",
+    "imdbUrl": "https://www.imdb.com/title/tt0068646/"
+  },
+  {
+    "id": "tt0468569",
+    "rank": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.1,
+    "votes": 3061260,
+    "runtime": 152,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL80_UY600_.jpg",
+    "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+    "cast": "Christian Bale, Heath Ledger",
+    "imdbUrl": "https://www.imdb.com/title/tt0468569/"
+  },
+  {
+    "id": "tt0071562",
+    "rank": 4,
+    "title": "The Godfather Part II",
+    "year": 1974,
+    "rating": 9,
+    "votes": 1447074,
+    "runtime": 202,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDIxMzBlZDktZjMxNy00ZGI4LTgxNDEtYWRlNzRjMjJmOGQ1XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate.",
+    "cast": "Al Pacino, Robert De Niro",
+    "imdbUrl": "https://www.imdb.com/title/tt0071562/"
+  },
+  {
+    "id": "tt0050083",
+    "rank": 5,
+    "title": "12 Angry Men",
+    "year": 1957,
+    "rating": 9,
+    "votes": 943640,
+    "runtime": 96,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "Approved",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The jury in a New York City murder trial is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence before jumping to a hasty verdict.",
+    "cast": "Henry Fonda, Lee J. Cobb",
+    "imdbUrl": "https://www.imdb.com/title/tt0050083/"
+  },
+  {
+    "id": "tt0167260",
+    "rank": 6,
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "rating": 9,
+    "votes": 2100721,
+    "runtime": 201,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+    "cast": "Elijah Wood, Viggo Mortensen",
+    "imdbUrl": "https://www.imdb.com/title/tt0167260/"
+  },
+  {
+    "id": "tt0108052",
+    "rank": 7,
+    "title": "Schindler's List",
+    "year": 1993,
+    "rating": 9,
+    "votes": 1540861,
+    "runtime": 195,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
+    "cast": "Liam Neeson, Ralph Fiennes",
+    "imdbUrl": "https://www.imdb.com/title/tt0108052/"
+  },
+  {
+    "id": "tt0110912",
+    "rank": 8,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "rating": 8.8,
+    "votes": 2361636,
+    "runtime": 154,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "cast": "John Travolta, Uma Thurman",
+    "imdbUrl": "https://www.imdb.com/title/tt0110912/"
+  },
+  {
+    "id": "tt0120737",
+    "rank": 9,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "rating": 8.9,
+    "votes": 2133256,
+    "runtime": 178,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzIxMDQ2YTctNDY4MC00ZTRhLTk4ODQtMTVlOWY4NTdiYmMwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+    "cast": "Elijah Wood, Ian McKellen",
+    "imdbUrl": "https://www.imdb.com/title/tt0120737/"
+  },
+  {
+    "id": "tt0060196",
+    "rank": 10,
+    "title": "Il buono, il brutto, il cattivo",
+    "year": 1966,
+    "rating": 8.8,
+    "votes": 865327,
+    "runtime": 178,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWM5ZjQxM2YtNDlmYi00ZDNhLWI4MWUtN2VkYjBlMTY1ZTkwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A bounty-hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+    "cast": "Clint Eastwood, Eli Wallach",
+    "imdbUrl": "https://www.imdb.com/title/tt0060196/"
+  },
+  {
+    "id": "tt0109830",
+    "rank": 11,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "rating": 8.8,
+    "votes": 2410268,
+    "runtime": 142,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.",
+    "cast": "Tom Hanks, Robin Wright",
+    "imdbUrl": "https://www.imdb.com/title/tt0109830/"
+  },
+  {
+    "id": "tt0167261",
+    "rank": 12,
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "rating": 8.8,
+    "votes": 1894851,
+    "runtime": 179,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGQxMDdiOWUtYjc1Ni00YzM1LWE2NjMtZTg3Y2JkMjEzMTJjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "While Frodo and Sam edge closer to Mordor with the help of the shifty Gollum, the divided fellowship makes a stand against Sauron's new ally, Saruman, and his hordes of Isengard.",
+    "cast": "Elijah Wood, Ian McKellen",
+    "imdbUrl": "https://www.imdb.com/title/tt0167261/"
+  },
+  {
+    "id": "tt0137523",
+    "rank": 13,
+    "title": "Fight Club",
+    "year": 1999,
+    "rating": 8.8,
+    "votes": 2503400,
+    "runtime": 139,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+    "cast": "Brad Pitt, Edward Norton",
+    "imdbUrl": "https://www.imdb.com/title/tt0137523/"
+  },
+  {
+    "id": "tt1375666",
+    "rank": 14,
+    "title": "Inception",
+    "year": 2010,
+    "rating": 8.8,
+    "votes": 2719456,
+    "runtime": 148,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL80_UY600_.jpg",
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.",
+    "cast": "Leonardo DiCaprio, Joseph Gordon-Levitt",
+    "imdbUrl": "https://www.imdb.com/title/tt1375666/"
+  },
+  {
+    "id": "tt0080684",
+    "rank": 15,
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": 1980,
+    "rating": 8.7,
+    "votes": 1460900,
+    "runtime": 124,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNGFlNDktZmJkNC00MDdhLTg0MTEtZjZiYWI3MGE5NWIwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "After the Empire overpowers the Rebel Alliance, Luke Skywalker begins training with Jedi Master Yoda, while Darth Vader and bounty hunter Boba Fett pursue his friends across the galaxy.",
+    "cast": "Mark Hamill, Harrison Ford",
+    "imdbUrl": "https://www.imdb.com/title/tt0080684/"
+  },
+  {
+    "id": "tt0133093",
+    "rank": 16,
+    "title": "The Matrix",
+    "year": 1999,
+    "rating": 8.7,
+    "votes": 2179575,
+    "runtime": 136,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
+    "cast": "Keanu Reeves, Laurence Fishburne",
+    "imdbUrl": "https://www.imdb.com/title/tt0133093/"
+  },
+  {
+    "id": "tt0099685",
+    "rank": 17,
+    "title": "GoodFellas",
+    "year": 1990,
+    "rating": 8.7,
+    "votes": 1343752,
+    "runtime": 145,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito.",
+    "cast": "Robert De Niro, Ray Liotta",
+    "imdbUrl": "https://www.imdb.com/title/tt0099685/"
+  },
+  {
+    "id": "tt0816692",
+    "rank": 18,
+    "title": "Interstellar",
+    "year": 2014,
+    "rating": 8.7,
+    "votes": 2391188,
+    "runtime": 169,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.",
+    "cast": "Matthew McConaughey, Anne Hathaway",
+    "imdbUrl": "https://www.imdb.com/title/tt0816692/"
+  },
+  {
+    "id": "tt0073486",
+    "rank": 19,
+    "title": "One Flew Over the Cuckoo's Nest",
+    "year": 1975,
+    "rating": 8.7,
+    "votes": 1128369,
+    "runtime": 133,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjBkMjgzMzYtNzRiMS00NDc3LWE4YTUtZjYxYjZhNjNhYzhhXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A rebellious convict is sent to a psychiatric hospital for evaluation in 1963 Oregon, and encourages his docile companions to take more control of their lives and defy the tyrannical head nurse.",
+    "cast": "Jack Nicholson, Louise Fletcher",
+    "imdbUrl": "https://www.imdb.com/title/tt0073486/"
+  },
+  {
+    "id": "tt0114369",
+    "rank": 20,
+    "title": "Se7en",
+    "year": 1995,
+    "rating": 8.6,
+    "votes": 1939656,
+    "runtime": 127,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2IzNzMxZjctZjUxZi00YzAxLTk3ZjMtODFjODdhMDU5NDM1XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Two detectives, a rookie and a veteran, hunt a serial killer who uses the seven deadly sins as his motives.",
+    "cast": "Morgan Freeman, Brad Pitt",
+    "imdbUrl": "https://www.imdb.com/title/tt0114369/"
+  },
+  {
+    "id": "tt0038650",
+    "rank": 21,
+    "title": "It's a Wonderful Life",
+    "year": 1946,
+    "rating": 8.6,
+    "votes": 532998,
+    "runtime": 130,
+    "genres": [
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "An angel is sent from Heaven to help a desperately frustrated businessman by showing him what life would have been like if he had never existed.",
+    "cast": "James Stewart, Donna Reed",
+    "imdbUrl": "https://www.imdb.com/title/tt0038650/"
+  },
+  {
+    "id": "tt0102926",
+    "rank": 22,
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "rating": 8.6,
+    "votes": 1656713,
+    "runtime": 118,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims.",
+    "cast": "Jodie Foster, Anthony Hopkins",
+    "imdbUrl": "https://www.imdb.com/title/tt0102926/"
+  },
+  {
+    "id": "tt0047478",
+    "rank": 23,
+    "title": "Shichinin no samurai",
+    "year": 1954,
+    "rating": 8.6,
+    "votes": 389508,
+    "runtime": 207,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "certificate": "Not Rated",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjliMWExOTMtZDQ3ZS00NWU3LWIyN2EtMjllNzk3ZTNlYzg4XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Farmers from a village exploited by bandits hire a veteran samurai for protection, and he gathers six other samurai to join him.",
+    "cast": "Toshirō Mifune, Takashi Shimura",
+    "imdbUrl": "https://www.imdb.com/title/tt0047478/"
+  },
+  {
+    "id": "tt0120815",
+    "rank": 24,
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "rating": 8.6,
+    "votes": 1587915,
+    "runtime": 169,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose comrades have been killed in action.",
+    "cast": "Tom Hanks, Matt Damon",
+    "imdbUrl": "https://www.imdb.com/title/tt0120815/"
+  },
+  {
+    "id": "tt0120689",
+    "rank": 25,
+    "title": "The Green Mile",
+    "year": 1999,
+    "rating": 8.6,
+    "votes": 1505572,
+    "runtime": 189,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Fantasy"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_QL80_UY600_.jpg",
+    "description": "A death row guard learns that a gentle giant in his charge possesses a mysterious gift.",
+    "cast": "Tom Hanks, Michael Clarke Duncan",
+    "imdbUrl": "https://www.imdb.com/title/tt0120689/"
+  },
+  {
+    "id": "tt0317248",
+    "rank": 26,
+    "title": "Cidade de Deus",
+    "year": 2002,
+    "rating": 8.6,
+    "votes": 846597,
+    "runtime": 130,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjY4NGI5OTUtY2ZlZS00Zjk4LTk5N2MtN2JmYWVjNGNmMGRlXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin.",
+    "cast": "Alexandre Rodrigues, Leandro Firmino",
+    "imdbUrl": "https://www.imdb.com/title/tt0317248/"
+  },
+  {
+    "id": "tt0118799",
+    "rank": 27,
+    "title": "La vita è bella",
+    "year": 1997,
+    "rating": 8.6,
+    "votes": 787459,
+    "runtime": 116,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "When an open-minded Jewish waiter and his son become victims of the Holocaust, he uses a perfect mixture of will, humor and imagination to protect his son from the dangers around their camp.",
+    "cast": "Roberto Benigni, Nicoletta Braschi",
+    "imdbUrl": "https://www.imdb.com/title/tt0118799/"
+  },
+  {
+    "id": "tt0103064",
+    "rank": 28,
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "rating": 8.6,
+    "votes": 1246890,
+    "runtime": 137,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGMyMGNkMDUtMjc2Ni00NWFlLTgyODEtZTY2MzBiZTg0OWZiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten year old son John from an even more advanced and powerful cyborg.",
+    "cast": "Arnold Schwarzenegger, Linda Hamilton",
+    "imdbUrl": "https://www.imdb.com/title/tt0103064/"
+  },
+  {
+    "id": "tt0076759",
+    "rank": 29,
+    "title": "Star Wars",
+    "year": 1977,
+    "rating": 8.6,
+    "votes": 1527535,
+    "runtime": 121,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGUwMDk0Y2MtNjBlNi00NmRiLTk2MWYtMGMyMDlhYmI4ZDBjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Luke Skywalker joins forces with a Jedi Knight, a cocky pilot, a Wookiee and two droids to save the galaxy from the Empire's world-destroying battle station, while also attempting to rescue Princess Leia from the mysterious Darth ...",
+    "cast": "Mark Hamill, Harrison Ford",
+    "imdbUrl": "https://www.imdb.com/title/tt0076759/"
+  },
+  {
+    "id": "tt0088763",
+    "rank": 30,
+    "title": "Back to the Future",
+    "year": 1985,
+    "rating": 8.5,
+    "votes": 1396652,
+    "runtime": 116,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmM3ZjE0NzctNjBiOC00MDZmLTgzMTUtNGVlOWFlOTNiZDJiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.",
+    "cast": "Michael J. Fox, Christopher Lloyd",
+    "imdbUrl": "https://www.imdb.com/title/tt0088763/"
+  },
+  {
+    "id": "tt0245429",
+    "rank": 31,
+    "title": "Sen to Chihiro no kamikakushi",
+    "year": 2001,
+    "rating": 8.6,
+    "votes": 926207,
+    "runtime": 124,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches and spirits, and where humans are changed into beasts.",
+    "cast": "Miyu Irino, Rumi Hiiragi",
+    "imdbUrl": "https://www.imdb.com/title/tt0245429/"
+  },
+  {
+    "id": "tt0253474",
+    "rank": 32,
+    "title": "The Pianist",
+    "year": 2002,
+    "rating": 8.5,
+    "votes": 980152,
+    "runtime": 150,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Music"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjEwNmEwYjgtNTk3ZC00NjljLTg5ZDctZTY3ZGQwZjRkZmQxXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "During WWII, acclaimed Polish musician Wladyslaw faces various struggles as he loses contact with his family. As the situation worsens, he hides in the ruins of Warsaw in order to survive.",
+    "cast": "Adrien Brody, Thomas Kretschmann",
+    "imdbUrl": "https://www.imdb.com/title/tt0253474/"
+  },
+  {
+    "id": "tt0172495",
+    "rank": 33,
+    "title": "Gladiator",
+    "year": 2000,
+    "rating": 8.5,
+    "votes": 1786589,
+    "runtime": 155,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+    "cast": "Russell Crowe, Joaquin Phoenix",
+    "imdbUrl": "https://www.imdb.com/title/tt0172495/"
+  },
+  {
+    "id": "tt6751668",
+    "rank": 34,
+    "title": "Gisaengchung",
+    "year": 2019,
+    "rating": 8.5,
+    "votes": 1091443,
+    "runtime": 132,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+    "cast": "Song Kang-ho, Lee Sun-kyun",
+    "imdbUrl": "https://www.imdb.com/title/tt6751668/"
+  },
+  {
+    "id": "tt0054215",
+    "rank": 35,
+    "title": "Psycho",
+    "year": 1960,
+    "rating": 8.5,
+    "votes": 760953,
+    "runtime": 109,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjZhMzFiZjItODA3ZC00MmRhLWIzMGYtMmVjOWUwYTA3MTRjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A secretary on the run for embezzlement takes refuge at a secluded California motel owned by a repressed man and his overbearing mother.",
+    "cast": "Anthony Perkins, Janet Leigh",
+    "imdbUrl": "https://www.imdb.com/title/tt0054215/"
+  },
+  {
+    "id": "tt0110357",
+    "rank": 36,
+    "title": "The Lion King",
+    "year": 1994,
+    "rating": 8.5,
+    "votes": 1217826,
+    "runtime": 88,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGRiZDZhZjItM2M3ZC00Y2IyLTk3Y2MtMWY5YjliNDFkZTJlXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+    "cast": "Matthew Broderick, Jeremy Irons",
+    "imdbUrl": "https://www.imdb.com/title/tt0110357/"
+  },
+  {
+    "id": "tt0095327",
+    "rank": 37,
+    "title": "Hotaru no haka",
+    "year": 1988,
+    "rating": 8.5,
+    "votes": 358914,
+    "runtime": 88,
+    "genres": [
+      "Animation",
+      "Drama",
+      "War"
+    ],
+    "certificate": "Not Rated",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTY5MmE2OGMtN2IxNC00MDY4LTkwMGEtZDUzOTYyNWE0ZTNjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A young boy and his little sister struggle to survive in Japan during World War II.",
+    "cast": "Tsutomu Tatsumi, Ayano Shiraishi",
+    "imdbUrl": "https://www.imdb.com/title/tt0095327/"
+  },
+  {
+    "id": "tt0407887",
+    "rank": 38,
+    "title": "The Departed",
+    "year": 2006,
+    "rating": 8.5,
+    "votes": 1505800,
+    "runtime": 151,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_QL80_UY600_.jpg",
+    "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+    "cast": "Leonardo DiCaprio, Matt Damon",
+    "imdbUrl": "https://www.imdb.com/title/tt0407887/"
+  },
+  {
+    "id": "tt2582802",
+    "rank": 39,
+    "title": "Whiplash",
+    "year": 2014,
+    "rating": 8.5,
+    "votes": 1093550,
+    "runtime": 106,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDFjOWFkYzktYzhhMC00NmYyLTkwY2EtYjViMDhmNzg0OGFkXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+    "cast": "Miles Teller, J.K. Simmons",
+    "imdbUrl": "https://www.imdb.com/title/tt2582802/"
+  },
+  {
+    "id": "tt0056058",
+    "rank": 40,
+    "title": "Seppuku",
+    "year": 1962,
+    "rating": 8.6,
+    "votes": 82304,
+    "runtime": 133,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "certificate": "Not Rated",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZThiZjU5ZDQtZDI4Mi00ZGYyLTkzOTktYmIzZTFlZTkxYzg5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "When a ronin requesting seppuku at a feudal lord's palace is told of the brutal suicide of another ronin who previously visited, he reveals how their pasts are intertwined - and in doing so challenges the clan's integrity.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0056058/"
+  },
+  {
+    "id": "tt0482571",
+    "rank": 41,
+    "title": "The Prestige",
+    "year": 2006,
+    "rating": 8.5,
+    "votes": 1534405,
+    "runtime": 130,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTM3MzQ5MjQ5OF5BMl5BanBnXkFtZTcwMTQ3NzMzMw@@._V1_QL80_UY600_.jpg",
+    "description": "Rival 19th-century magicians engage in a bitter battle for trade secrets.",
+    "cast": "Christian Bale, Hugh Jackman",
+    "imdbUrl": "https://www.imdb.com/title/tt0482571/"
+  },
+  {
+    "id": "tt0120586",
+    "rank": 42,
+    "title": "American History X",
+    "year": 1998,
+    "rating": 8.5,
+    "votes": 1242066,
+    "runtime": 119,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzhiOTQ0NDItOTg0Zi00OGVmLWE0OGEtMTI4NDM0NWMxZWU4XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Living a life marked by violence, neo-Nazi Derek finally goes to prison after killing two black youths. Upon his release, Derek vows to change; he hopes to prevent his brother, Danny, who idolizes Derek, from following in his foot...",
+    "cast": "Edward Norton, Edward Furlong",
+    "imdbUrl": "https://www.imdb.com/title/tt0120586/"
+  },
+  {
+    "id": "tt0110413",
+    "rank": 43,
+    "title": "Léon",
+    "year": 1994,
+    "rating": 8.5,
+    "votes": 1315603,
+    "runtime": 110,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGRkYTNhOWQtYmI0Ni00MjZhLWJmMzAtMTA2Mjg4NGNiNDU0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "An Italian hit man protects a New York orphan.",
+    "cast": "Jean Reno, Gary Oldman",
+    "imdbUrl": "https://www.imdb.com/title/tt0110413/"
+  },
+  {
+    "id": "tt9362722",
+    "rank": 44,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "rating": 8.5,
+    "votes": 474900,
+    "runtime": 140,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
+    "cast": "Shameik Moore, Hailee Steinfeld",
+    "imdbUrl": "https://www.imdb.com/title/tt9362722/"
+  },
+  {
+    "id": "tt0034583",
+    "rank": 45,
+    "title": "Casablanca",
+    "year": 1942,
+    "rating": 8.5,
+    "votes": 638244,
+    "runtime": 102,
+    "genres": [
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWEzN2U1YTYtYTQyMS00NTVkLWE2NGQtZWFlMmM0MDNjMmRiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco.",
+    "cast": "Humphrey Bogart, Ingrid Bergman",
+    "imdbUrl": "https://www.imdb.com/title/tt0034583/"
+  },
+  {
+    "id": "tt0095765",
+    "rank": 46,
+    "title": "Nuovo Cinema Paradiso",
+    "year": 1988,
+    "rating": 8.5,
+    "votes": 305461,
+    "runtime": 174,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTljNzc4YWEtYTZlMS00ODMyLWIwMTAtNWQxY2VkMDEwYTk5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Salvatore, a famous film director, returns to his hometown for the funeral of the local theater's film projectionist, Alfredo. He reminisces about his life as a young boy falling in love with cinema.",
+    "cast": "Philippe Noiret, Enzo Cannavale",
+    "imdbUrl": "https://www.imdb.com/title/tt0095765/"
+  },
+  {
+    "id": "tt0114814",
+    "rank": 47,
+    "title": "The Usual Suspects",
+    "year": 1995,
+    "rating": 8.5,
+    "votes": 1201698,
+    "runtime": 106,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTE5MDUxZDUtZWZmZC00NDVmLWFhOGQtNWI2YTc4NzY3MGQ0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The sole survivor of a pier shoot-out tells the story of how a notorious criminal influenced the events that began with five criminals meeting in a seemingly random police lineup.",
+    "cast": "Kevin Spacey, Gabriel Byrne",
+    "imdbUrl": "https://www.imdb.com/title/tt0114814/"
+  },
+  {
+    "id": "tt1675434",
+    "rank": 48,
+    "title": "Intouchables",
+    "year": 2011,
+    "rating": 8.5,
+    "votes": 990559,
+    "runtime": 112,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_QL80_UY600_.jpg",
+    "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+    "cast": "François Cluzet, Omar Sy",
+    "imdbUrl": "https://www.imdb.com/title/tt1675434/"
+  },
+  {
+    "id": "tt0078748",
+    "rank": 49,
+    "title": "Alien",
+    "year": 1979,
+    "rating": 8.5,
+    "votes": 1028924,
+    "runtime": 117,
+    "genres": [
+      "Horror",
+      "Sci-Fi"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2NhMDk2MmEtZDQzOC00MmY5LThhYzAtMDdjZGFjOGZjMjdjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "After investigating a mysterious transmission of unknown origin, the crew of a commercial spacecraft encounters a deadly lifeform.",
+    "cast": "Sigourney Weaver, Tom Skerritt",
+    "imdbUrl": "https://www.imdb.com/title/tt0078748/"
+  },
+  {
+    "id": "tt0027977",
+    "rank": 50,
+    "title": "Modern Times",
+    "year": 1936,
+    "rating": 8.5,
+    "votes": 276117,
+    "runtime": 87,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODVkZGFhNGQtYjdiYi00Njc4LWFmYTItNTlmNzJjMTg1ZDc5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The Tramp struggles to live in modern industrial society with the help of a young homeless woman.",
+    "cast": "Charles Chaplin, Paulette Goddard",
+    "imdbUrl": "https://www.imdb.com/title/tt0027977/"
+  },
+  {
+    "id": "tt0047396",
+    "rank": 51,
+    "title": "Rear Window",
+    "year": 1954,
+    "rating": 8.5,
+    "votes": 553325,
+    "runtime": 112,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODZhOWI1ODgtMzdiOS00YjNkLTgwOGUtYmIyZDg5ZmQwMzQ1XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A bored photographer recovering from a broken leg passes the time by watching his neighbors and begins to suspect one of them of murder.",
+    "cast": "James Stewart, Grace Kelly",
+    "imdbUrl": "https://www.imdb.com/title/tt0047396/"
+  },
+  {
+    "id": "tt1853728",
+    "rank": 52,
+    "title": "Django Unchained",
+    "year": 2012,
+    "rating": 8.5,
+    "votes": 1814792,
+    "runtime": 165,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_QL80_UY600_.jpg",
+    "description": "With the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi.",
+    "cast": "Jamie Foxx, Christoph Waltz",
+    "imdbUrl": "https://www.imdb.com/title/tt1853728/"
+  },
+  {
+    "id": "tt0064116",
+    "rank": 53,
+    "title": "C'era una volta il West",
+    "year": 1968,
+    "rating": 8.5,
+    "votes": 372789,
+    "runtime": 166,
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjYyNGY1MDEtN2I1MC00MGVhLTljZTYtODQ1NzQ0ODc2NzZlXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A mysterious stranger with a harmonica teams up with a notorious desperado to protect a beautiful widow and her land from a ruthless assassin in the employ of a railroad tycoon.",
+    "cast": "Henry Fonda, Charles Bronson",
+    "imdbUrl": "https://www.imdb.com/title/tt0064116/"
+  },
+  {
+    "id": "tt0021749",
+    "rank": 54,
+    "title": "City Lights",
+    "year": 1931,
+    "rating": 8.5,
+    "votes": 209134,
+    "runtime": 87,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmMwZDIyZWUtODVhYS00MDRmLTg0N2ItMzU5MGZhN2IxNmZjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "With the aid of a wealthy erratic tippler, a dewy-eyed tramp who has fallen in love with a sightless flower girl accumulates money to be able to help her medically.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0021749/"
+  },
+  {
+    "id": "tt0078788",
+    "rank": 55,
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "rating": 8.4,
+    "votes": 749687,
+    "runtime": 147,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "War"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDhiMTljYjYtODc1Yy00MmEwLTg2OTYtYmE1YTRmNDE4MmEwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+    "cast": "Martin Sheen, Marlon Brando",
+    "imdbUrl": "https://www.imdb.com/title/tt0078788/"
+  },
+  {
+    "id": "tt0910970",
+    "rank": 56,
+    "title": "WALL·E",
+    "year": 2008,
+    "rating": 8.4,
+    "votes": 1276638,
+    "runtime": 98,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_QL80_UY600_.jpg",
+    "description": "A robot who is responsible for cleaning a waste-covered Earth meets another robot and falls in love with her. Together, they set out on a journey that will alter the fate of mankind.",
+    "cast": "Ben Burtt, Elissa Knight",
+    "imdbUrl": "https://www.imdb.com/title/tt0910970/"
+  },
+  {
+    "id": "tt0209144",
+    "rank": 57,
+    "title": "Memento",
+    "year": 2000,
+    "rating": 8.4,
+    "votes": 1394110,
+    "runtime": 113,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmQ3MjliNjAtNWFiZS00YWI1LTlmZTktMzBiNDE1NjRhZjU0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer.",
+    "cast": "Guy Pearce, Carrie-Anne Moss",
+    "imdbUrl": "https://www.imdb.com/title/tt0209144/"
+  },
+  {
+    "id": "tt15239678",
+    "rank": 58,
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "rating": 8.5,
+    "votes": 658238,
+    "runtime": 166,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the universe, he endeavors to prevent a terrible fu...",
+    "cast": "Timothée Chalamet, Zendaya",
+    "imdbUrl": "https://www.imdb.com/title/tt15239678/"
+  },
+  {
+    "id": "tt0082971",
+    "rank": 59,
+    "title": "Raiders of the Lost Ark",
+    "year": 1981,
+    "rating": 8.4,
+    "votes": 1084547,
+    "runtime": 115,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGNhMjg2ZjgtYzk4Ni00MTViLTg1MmUtYzM2MDZiYjZlMmU3XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "In 1936, archaeologist Indiana Jones is tasked by Army Intelligence to help locate a legendary ancient power, the Ark of Covenant, before the Nazis get it first.",
+    "cast": "Harrison Ford, Karen Allen",
+    "imdbUrl": "https://www.imdb.com/title/tt0082971/"
+  },
+  {
+    "id": "tt4154756",
+    "rank": 60,
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "rating": 8.4,
+    "votes": 1311535,
+    "runtime": 149,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_QL80_UY600_.jpg",
+    "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+    "cast": "Robert Downey Jr., Chris Hemsworth",
+    "imdbUrl": "https://www.imdb.com/title/tt4154756/"
+  },
+  {
+    "id": "tt0405094",
+    "rank": 61,
+    "title": "Das Leben der Anderen",
+    "year": 2006,
+    "rating": 8.4,
+    "votes": 431544,
+    "runtime": 137,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjM1N2Q0YWEtN2E5MC00NDM3LTk2NTEtMTc1NTk5OTA5ZGIzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "In 1984 East Berlin, an agent of the secret police conducting surveillance on a writer and his lover finds himself becoming increasingly absorbed by their lives.",
+    "cast": "Ulrich Mühe, Martina Gedeck",
+    "imdbUrl": "https://www.imdb.com/title/tt0405094/"
+  },
+  {
+    "id": "tt0043014",
+    "rank": 62,
+    "title": "Sunset Blvd.",
+    "year": 1950,
+    "rating": 8.4,
+    "votes": 251747,
+    "runtime": 110,
+    "genres": [
+      "Drama",
+      "Film-Noir"
+    ],
+    "certificate": "Approved",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTU0NTkyNzYwMF5BMl5BanBnXkFtZTgwMDU0NDk5MTI@._V1_QL80_UY600_.jpg",
+    "description": "A screenwriter develops a dangerous relationship with a faded film star determined to make a triumphant return.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0043014/"
+  },
+  {
+    "id": "tt4633694",
+    "rank": 63,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "rating": 8.4,
+    "votes": 747044,
+    "runtime": 117,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_QL80_UY600_.jpg",
+    "description": "Teen Miles Morales becomes the Spider-Man of his universe and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
+    "cast": "Shameik Moore, Jake Johnson",
+    "imdbUrl": "https://www.imdb.com/title/tt4633694/"
+  },
+  {
+    "id": "tt0051201",
+    "rank": 64,
+    "title": "Witness for the Prosecution",
+    "year": 1957,
+    "rating": 8.4,
+    "votes": 152761,
+    "runtime": 116,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "certificate": "Approved",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNTQzMzQtMWViMi00ODQ1LTg0MTEtYWE4ZWZlYjM4YjJhXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A veteran British barrister must defend his client in a murder trial that has surprise after surprise.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0051201/"
+  },
+  {
+    "id": "tt0050825",
+    "rank": 65,
+    "title": "Paths of Glory",
+    "year": 1957,
+    "rating": 8.4,
+    "votes": 229221,
+    "runtime": 88,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "certificate": "Approved",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmQ2NmI2ODYtMDQzNS00NzQyLTkzZjgtZmZlYTQ5MTc1OWU3XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A colonel defends three of his soldiers in a court-martial after they abandon a suicidal attack.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0050825/"
+  },
+  {
+    "id": "tt0081505",
+    "rank": 66,
+    "title": "The Shining",
+    "year": 1980,
+    "rating": 8.4,
+    "votes": 1180685,
+    "runtime": 146,
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A family heads to an isolated hotel for the winter, where a sinister presence influences the father into violence. At the same time, his psychic son sees horrifying forebodings from both the past and the future.",
+    "cast": "Jack Nicholson, Shelley Duvall",
+    "imdbUrl": "https://www.imdb.com/title/tt0081505/"
+  },
+  {
+    "id": "tt0032553",
+    "rank": 67,
+    "title": "The Great Dictator",
+    "year": 1940,
+    "rating": 8.4,
+    "votes": 251120,
+    "runtime": 125,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "War"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjc4ZjEwNDUtMjlmZS00NzQ4LTg2N2MtMGI3ZjMyMmM3ZDM2XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0032553/"
+  },
+  {
+    "id": "tt0361748",
+    "rank": 68,
+    "title": "Inglourious Basterds",
+    "year": 2009,
+    "rating": 8.4,
+    "votes": 1709194,
+    "runtime": 153,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "War"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same.",
+    "cast": "Brad Pitt, Diane Kruger",
+    "imdbUrl": "https://www.imdb.com/title/tt0361748/"
+  },
+  {
+    "id": "tt23849204",
+    "rank": 69,
+    "title": "12th Fail",
+    "year": 2023,
+    "rating": 8.7,
+    "votes": 154092,
+    "runtime": 147,
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "certificate": "NR",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTE3OTIxZDYtNjA0NC00N2YxLTg1NGQtOTYxNmZkMDkwOWNjXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The real-life story of IPS Officer Manoj Kumar Sharma and IRS Officer Shraddha Joshi.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt23849204/"
+  },
+  {
+    "id": "tt0090605",
+    "rank": 70,
+    "title": "Aliens",
+    "year": 1986,
+    "rating": 8.4,
+    "votes": 817012,
+    "runtime": 137,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjIyNGJhYzYtN2I1My00OTVhLWEyMzItZTVjNDMzOTVkYWViXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Decades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony but finds herself battling the Alien Queen and her offspring.",
+    "cast": "Sigourney Weaver, Michael Biehn",
+    "imdbUrl": "https://www.imdb.com/title/tt0090605/"
+  },
+  {
+    "id": "tt1345836",
+    "rank": 71,
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "rating": 8.4,
+    "votes": 1935256,
+    "runtime": 164,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_QL80_UY600_.jpg",
+    "description": "Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again.",
+    "cast": "Christian Bale, Tom Hardy",
+    "imdbUrl": "https://www.imdb.com/title/tt1345836/"
+  },
+  {
+    "id": "tt2380307",
+    "rank": 72,
+    "title": "Coco",
+    "year": 2017,
+    "rating": 8.4,
+    "votes": 664460,
+    "runtime": 105,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+    "cast": "Anthony Gonzalez, Gael García Bernal",
+    "imdbUrl": "https://www.imdb.com/title/tt2380307/"
+  },
+  {
+    "id": "tt0086879",
+    "rank": 73,
+    "title": "Amadeus",
+    "year": 1984,
+    "rating": 8.4,
+    "votes": 453419,
+    "runtime": 160,
+    "genres": [
+      "Biography",
+      "Drama",
+      "Music"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzc2MjM0NTMtOGY4NC00NzY1LWE2ODUtZjMzY2RhNGNkZDAyXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The life and work of Wolfgang Amadeus Mozart seen through the eyes of his contemporary and rival, Antonio Salieri.",
+    "cast": "F. Murray Abraham, Tom Hulce",
+    "imdbUrl": "https://www.imdb.com/title/tt0086879/"
+  },
+  {
+    "id": "tt4154796",
+    "rank": 74,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "rating": 8.4,
+    "votes": 1381174,
+    "runtime": 181,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL80_UY600_.jpg",
+    "description": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+    "cast": "Robert Downey Jr., Chris Evans",
+    "imdbUrl": "https://www.imdb.com/title/tt4154796/"
+  },
+  {
+    "id": "tt0114709",
+    "rank": 75,
+    "title": "Toy Story",
+    "year": 1995,
+    "rating": 8.3,
+    "votes": 1136295,
+    "runtime": 81,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTA3OWVjOWItNjE1NS00NzZiLWE1MjgtZDZhMWI1ZTlkNzYwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A cowboy doll is profoundly jealous when a new spaceman action figure supplants him as the top toy in a boy's bedroom. When circumstances separate them from their owner, the duo have to put aside their differences to return to him.",
+    "cast": "Tom Hanks, Tim Allen",
+    "imdbUrl": "https://www.imdb.com/title/tt0114709/"
+  },
+  {
+    "id": "tt0119217",
+    "rank": 76,
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "rating": 8.3,
+    "votes": 1154872,
+    "runtime": 126,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDdjZGQ5YzEtNTc2My00Mjc0LWFlMTctYzkwMzZlNzdiZWYzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A therapist counsels Will Hunting, a janitor with a genius IQ.",
+    "cast": "Robin Williams, Matt Damon",
+    "imdbUrl": "https://www.imdb.com/title/tt0119217/"
+  },
+  {
+    "id": "tt0057565",
+    "rank": 77,
+    "title": "Tengoku to jigoku",
+    "year": 1963,
+    "rating": 8.4,
+    "votes": 62899,
+    "runtime": 143,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "certificate": "Not Rated",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGJiNzllYjktODAzNS00OGUzLTlmY2MtMjA2ZTZhYTY1OTc4XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "An executive of a Yokohama shoe company becomes a victim of extortion when his chauffeur's son is kidnapped by mistake and held for ransom.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0057565/"
+  },
+  {
+    "id": "tt0057012",
+    "rank": 78,
+    "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "year": 1964,
+    "rating": 8.3,
+    "votes": 542075,
+    "runtime": 95,
+    "genres": [
+      "Comedy",
+      "War"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjFjYzBlOTktMTI2OS00ZWVhLTgxMDUtNzAwODY2NmI3YTAzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A mentally unstable American general orders a hydrogen bomb attack on the Soviet Union, triggering a path to global nuclear holocaust that a war room full of politicians and generals frantically tries to stop.",
+    "cast": "Peter Sellers, George C. Scott",
+    "imdbUrl": "https://www.imdb.com/title/tt0057012/"
+  },
+  {
+    "id": "tt0364569",
+    "rank": 79,
+    "title": "Oldeuboi",
+    "year": 2003,
+    "rating": 8.3,
+    "votes": 690138,
+    "runtime": 120,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTI3NTQyMzU5M15BMl5BanBnXkFtZTcwMTM2MjgyMQ@@._V1_QL80_UY600_.jpg",
+    "description": "After being kidnapped and imprisoned for fifteen years, Oh Dae-Su is released, only to find that he must track down his captor in five days.",
+    "cast": "Choi Min-sik, Yoo Ji-tae",
+    "imdbUrl": "https://www.imdb.com/title/tt0364569/"
+  },
+  {
+    "id": "tt0082096",
+    "rank": 80,
+    "title": "Das Boot",
+    "year": 1981,
+    "rating": 8.4,
+    "votes": 281541,
+    "runtime": 149,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "certificate": "NR",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGU0MWZlMTUtM2Y3Ny00NGNmLWE5NmEtN2YxOWQzMGM3ZWYzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A German U-boat stalks the frigid waters of the North Atlantic as its young crew experience the sheer terror and claustrophobic life of a submariner in World War II.",
+    "cast": "Jürgen Prochnow, Herbert Grönemeyer",
+    "imdbUrl": "https://www.imdb.com/title/tt0082096/"
+  },
+  {
+    "id": "tt0112573",
+    "rank": 81,
+    "title": "Braveheart",
+    "year": 1995,
+    "rating": 8.3,
+    "votes": 1138291,
+    "runtime": 178,
+    "genres": [
+      "Biography",
+      "Drama",
+      "War"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGMxZDBhNGQtYTZlNi00N2UzLWI4NDEtNmUzNWM2NTdmZDA0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Scottish warrior William Wallace leads his countrymen in a rebellion to free his homeland from the tyranny of King Edward I of England.",
+    "cast": "Mel Gibson, Sophie Marceau",
+    "imdbUrl": "https://www.imdb.com/title/tt0112573/"
+  },
+  {
+    "id": "tt5311514",
+    "rank": 82,
+    "title": "Kimi no na wa.",
+    "year": 2016,
+    "rating": 8.4,
+    "votes": 367162,
+    "runtime": 106,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "certificate": "NR",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI1ODZkYTgtYTY3Yy00ZTJkLWFkOTgtZDUyYWM4MzQwNjk0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Two teenagers share a profound, magical connection upon discovering they are swapping bodies. Things manage to become even more complicated when the boy and girl decide to meet in person.",
+    "cast": "Ryûnosuke Kamiki, Mone Kamishiraishi",
+    "imdbUrl": "https://www.imdb.com/title/tt5311514/"
+  },
+  {
+    "id": "tt0119698",
+    "rank": 83,
+    "title": "Mononoke-hime",
+    "year": 1997,
+    "rating": 8.3,
+    "votes": 466565,
+    "runtime": 133,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjAzODViNGEtMjBkYi00N2U5LWJjNjAtY2U0MGJhZTEwOTU0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "While seeking to cure himself of a curse, young warrior Ashitaka stumbles into a conflict between the people of Iron Town and Princess Mononoke, a girl raised by wolves, who will stop at nothing to prevent the destruction of her h...",
+    "cast": "Yôji Matsuda, Yuriko Ishida",
+    "imdbUrl": "https://www.imdb.com/title/tt0119698/"
+  },
+  {
+    "id": "tt0169547",
+    "rank": 84,
+    "title": "American Beauty",
+    "year": 1999,
+    "rating": 8.3,
+    "votes": 1257936,
+    "runtime": 122,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDI1MDE0OTMtMmI2MS00Yjc2LTg2MTItMWExYTg5NzA1OGUzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A sexually frustrated suburban father has a mid-life crisis after becoming infatuated with his daughter's best friend.",
+    "cast": "Kevin Spacey, Annette Bening",
+    "imdbUrl": "https://www.imdb.com/title/tt0169547/"
+  },
+  {
+    "id": "tt1187043",
+    "rank": 85,
+    "title": "3 Idiots",
+    "year": 2009,
+    "rating": 8.4,
+    "votes": 465504,
+    "runtime": 170,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "certificate": "PG-13",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Two friends are searching for their long lost companion. They revisit their college days and recall the memories of their friend who inspired them to think differently, even as the rest of the world called them \"idiots\".",
+    "cast": "Aamir Khan, Madhavan",
+    "imdbUrl": "https://www.imdb.com/title/tt1187043/"
+  },
+  {
+    "id": "tt7286456",
+    "rank": 86,
+    "title": "Joker",
+    "year": 2019,
+    "rating": 8.3,
+    "votes": 1633112,
+    "runtime": 122,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Arthur Fleck, a party clown and a failed stand-up comedian, leads an impoverished life with his ailing mother. However, when society shuns him and brands him as a freak, he decides to embrace the life of chaos in Gotham City.",
+    "cast": "Joaquin Phoenix, Robert De Niro",
+    "imdbUrl": "https://www.imdb.com/title/tt7286456/"
+  },
+  {
+    "id": "tt8267604",
+    "rank": 87,
+    "title": "Capharnaüm",
+    "year": 2018,
+    "rating": 8.4,
+    "votes": 118421,
+    "runtime": 126,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzEyMzQ1OTktZTljZi00OWQzLWE2ZmUtZjQyNzBjYjE1NTc0XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "While serving a five-year sentence for a violent crime, a 12-year-old boy sues his parents for neglect.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt8267604/"
+  },
+  {
+    "id": "tt0087843",
+    "rank": 88,
+    "title": "Once Upon a Time in America",
+    "year": 1984,
+    "rating": 8.3,
+    "votes": 399058,
+    "runtime": 229,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDQ0ZTg2OGUtZjMyOC00M2M5LThkMmItZmM2MmUzMmIxMWJhXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan 35 years later, where he must once again confront the ghosts and regrets of his old life.",
+    "cast": "Robert De Niro, James Woods",
+    "imdbUrl": "https://www.imdb.com/title/tt0087843/"
+  },
+  {
+    "id": "tt0045152",
+    "rank": 89,
+    "title": "Singin' in the Rain",
+    "year": 1952,
+    "rating": 8.3,
+    "votes": 275364,
+    "runtime": 103,
+    "genres": [
+      "Comedy",
+      "Musical",
+      "Romance"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGQzZDFjZWUtZDU4ZS00ZjM3LTgyYmItYjA3YmIwYzRkZWY3XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.",
+    "cast": "Gene Kelly, Donald O'Connor",
+    "imdbUrl": "https://www.imdb.com/title/tt0045152/"
+  },
+  {
+    "id": "tt0091251",
+    "rank": 90,
+    "title": "Idi i smotri",
+    "year": 1985,
+    "rating": 8.3,
+    "votes": 115256,
+    "runtime": 142,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "certificate": "Not Rated",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDlkZmVkZDAtZGFmMS00OWIzLWJkY2YtNWE5NjNhNjhiZGE3XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "After finding an old rifle, a young boy joins the Soviet resistance movement against ruthless German forces and experiences the horrors of World War II.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0091251/"
+  },
+  {
+    "id": "tt0180093",
+    "rank": 91,
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "rating": 8.3,
+    "votes": 948391,
+    "runtime": 102,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "NC-17",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2ZlMjIzZjctYzA2My00ZWYyLWI4ZjctMGI2NWYyNzFiZjAwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The drug-induced utopias of four Coney Island people are shattered when their addictions run deep.",
+    "cast": "Ellen Burstyn, Jared Leto",
+    "imdbUrl": "https://www.imdb.com/title/tt0180093/"
+  },
+  {
+    "id": "tt0086190",
+    "rank": 92,
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "year": 1983,
+    "rating": 8.3,
+    "votes": 1178212,
+    "runtime": 131,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWEwOTI0MmUtMGNmNy00ODViLTlkZDQtZTg1YmQ3MDgyNTUzXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "After rescuing Han Solo from Jabba the Hutt, the Rebel Alliance attempts to destroy the second Death Star while Luke struggles to help Darth Vader back from the dark side.",
+    "cast": "Mark Hamill, Harrison Ford",
+    "imdbUrl": "https://www.imdb.com/title/tt0086190/"
+  },
+  {
+    "id": "tt0435761",
+    "rank": 93,
+    "title": "Toy Story 3",
+    "year": 2010,
+    "rating": 8.3,
+    "votes": 942005,
+    "runtime": 103,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_QL80_UY600_.jpg",
+    "description": "The toys are mistakenly delivered to a day-care center instead of the attic right before Andy leaves for college, and it's up to Woody to convince the other toys that they weren't abandoned and to return home.",
+    "cast": "Tom Hanks, Tim Allen",
+    "imdbUrl": "https://www.imdb.com/title/tt0435761/"
+  },
+  {
+    "id": "tt2106476",
+    "rank": 94,
+    "title": "Jagten",
+    "year": 2012,
+    "rating": 8.3,
+    "votes": 393795,
+    "runtime": 115,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg2NDg3ODg4NF5BMl5BanBnXkFtZTcwNzk3NTc3Nw@@._V1_QL80_UY600_.jpg",
+    "description": "A teacher lives a lonely life, all the while struggling over his son's custody. His life slowly gets better as he finds love and receives good news from his son, but his new luck is about to be brutally shattered by an innocent li...",
+    "cast": "Mads Mikkelsen, Thomas Bo Larsen",
+    "imdbUrl": "https://www.imdb.com/title/tt2106476/"
+  },
+  {
+    "id": "tt0044741",
+    "rank": 95,
+    "title": "Ikiru",
+    "year": 1952,
+    "rating": 8.3,
+    "votes": 98404,
+    "runtime": 143,
+    "genres": [
+      "Drama"
+    ],
+    "certificate": "Not Rated",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTk4OGEwNDQtOGI2MC00MTU2LTk0YTEtNmU5NTIxMWNkNDhlXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A bureaucrat tries to find meaning in his life after he discovers he has terminal cancer.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0044741/"
+  },
+  {
+    "id": "tt0338013",
+    "rank": 96,
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "rating": 8.3,
+    "votes": 1149316,
+    "runtime": 108,
+    "genres": [
+      "Drama",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY4NzcwODg3Nl5BMl5BanBnXkFtZTcwNTEwOTMyMw@@._V1_QL80_UY600_.jpg",
+    "description": "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories forever.",
+    "cast": "Jim Carrey, Kate Winslet",
+    "imdbUrl": "https://www.imdb.com/title/tt0338013/"
+  },
+  {
+    "id": "tt1255953",
+    "rank": 97,
+    "title": "Incendies",
+    "year": 2010,
+    "rating": 8.3,
+    "votes": 234433,
+    "runtime": 131,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "War"
+    ],
+    "certificate": "R",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWFmMjdmNjctNzhhOC00ZmMzLTkwOGItMmVmZDU4MjE2MTYwXkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "Twins journey to the Middle East to discover their family history and fulfill their mother's last wishes.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt1255953/"
+  },
+  {
+    "id": "tt0053604",
+    "rank": 98,
+    "title": "The Apartment",
+    "year": 1960,
+    "rating": 8.3,
+    "votes": 211501,
+    "runtime": 125,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "certificate": "Approved",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDdhMzVhOWQtNDU2Mi00ZmZmLWJiZDMtY2QxMjhjY2Y1ZTI5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "A Manhattan insurance clerk tries to rise in his company by letting its executives use his apartment for trysts, but office politics and his own romantic hopes complicate matters.",
+    "cast": "",
+    "imdbUrl": "https://www.imdb.com/title/tt0053604/"
+  },
+  {
+    "id": "tt0062622",
+    "rank": 99,
+    "title": "2001: A Space Odyssey",
+    "year": 1968,
+    "rating": 8.3,
+    "votes": 761507,
+    "runtime": 149,
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "certificate": "G",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two humans and one supercomputer is sent to Jupiter to find its origins.",
+    "cast": "Keir Dullea, Gary Lockwood",
+    "imdbUrl": "https://www.imdb.com/title/tt0062622/"
+  },
+  {
+    "id": "tt0056172",
+    "rank": 100,
+    "title": "Lawrence of Arabia",
+    "year": 1962,
+    "rating": 8.3,
+    "votes": 332576,
+    "runtime": 227,
+    "genres": [
+      "Adventure",
+      "Biography",
+      "Drama"
+    ],
+    "certificate": "PG",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjY0YTQ1OTAtYjEyNy00NTQ4LThlMTQtM2QwYTVhYWFhNjU5XkEyXkFqcGc@._V1_QL80_UY600_.jpg",
+    "description": "The story of T.E. Lawrence, the English officer who successfully united and led the diverse, often warring, Arab tribes during World War I in order to fight the Turks.",
+    "cast": "Peter O'Toole, Alec Guinness",
+    "imdbUrl": "https://www.imdb.com/title/tt0056172/"
+  }
+]
