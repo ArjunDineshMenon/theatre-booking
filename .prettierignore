@@ -1,0 +1,6 @@
+node_modules
+dist
+package-lock.json
+data/movies.json
+data/*.sqlite*
+docs/screenshots

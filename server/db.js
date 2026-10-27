@@ -24,6 +24,12 @@ export function openDatabase(path = process.env.DATABASE_PATH || 'data/cinema.sq
 }
 export function transaction(db, action) {
   db.exec('BEGIN IMMEDIATE');
-  try { const result = action(); db.exec('COMMIT'); return result; }
-  catch (e) { db.exec('ROLLBACK'); throw e; }
+  try {
+    const result = action();
+    db.exec('COMMIT');
+    return result;
+  } catch (e) {
+    db.exec('ROLLBACK');
+    throw e;
+  }
 }

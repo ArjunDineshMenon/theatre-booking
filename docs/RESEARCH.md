@@ -3,11 +3,13 @@
 Research date: 27 October 2026.
 
 Primary sources:
+
 - Fandango ticket and concessions policy: https://www.fandango.com/policies/ticket-and-concessions-policy (updated 22 July 2026). Explains convenience fees, full-order refund eligibility, theatre-specific deadlines, digital tickets, and concessions.
 - BookMyShow PVR cancellation guide: https://support.bookmyshow.com/support/solutions/articles/4000188405-pvr-cancellation. Describes cancellation windows, retained booking fees, refund percentages, and order management.
 - IMDb chart: https://www.imdb.com/chart/top/. Automated access returned 403; no claim of live verification is made.
 
 Product decisions:
+
 1. Show the complete price and itemized breakdown before checkout. Frame demo uses no convenience fee.
 2. Provide explicit cancellation terms next to checkout and the ticket: full demo refund until 30 minutes before the screening.
 3. Offer a best-seats-together suggestion, accessible seat labels, and a visible reserved/held/selected legend.
