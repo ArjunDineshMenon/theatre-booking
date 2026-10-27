@@ -64,7 +64,7 @@ test('catalog includes exactly 100 unique IMDb films with posters and provenance
   assert.ok(
     r.body.movies.every((m) => m.poster.startsWith('https://') && m.year > 1900 && m.runtime > 0),
   );
-  assert.match(r.body.source.chartSnapshot, /2025/);
+  assert.equal(r.body.source.chartSnapshot, '2026-10-27');
 });
 test('competing sessions cannot hold or book the same seat', async () => {
   const a = client(),

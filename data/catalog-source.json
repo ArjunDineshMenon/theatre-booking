@@ -1,10 +1,12 @@
 {
   "chart": "IMDb Top 250, first 100 entries",
-  "chartSnapshot": "August 20, 2025 09:42 AM UTC",
-  "chartSource": "https://raw.githubusercontent.com/sharmadhiraj/free-json-datasets/master/docs/sports-entertainment/imdb_top_movies.json",
+  "chartSnapshot": "2026-10-27",
+  "chartSource": "https://www.imdb.com/chart/top/?view=detailed",
+  "snapshotFile": "data/imdb-chart-2026-10-27.json",
+  "method": "Read from the rendered official IMDb chart in a browser, sorted by ranking.",
   "metadataSource": "https://quantavil.github.io/imdb-dataset/titles.json.gz",
   "metadataUpdated": "2026-09-14 16:03:26",
-  "importedAt": "2026-10-27T10:35:20.014Z",
+  "importedAt": "2026-10-27T10:53:06.992Z",
   "count": 100,
-  "notice": "Archived chart snapshot, not a verified live ranking. Metadata courtesy of IMDb. Educational, non-commercial demo. Screening inventory is fictional."
+  "notice": "Official IMDb chart snapshot observed 27 October 2026, not a continuously live ranking. Vote totals are displayed rounded by IMDb. Genres supplemented from the attributed IMDb metadata dataset. Educational, non-commercial demo. Screening inventory is fictional."
 }
