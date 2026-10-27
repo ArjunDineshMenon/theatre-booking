@@ -592,6 +592,10 @@ select option {
   color: #edf4f0;
   text-shadow: 0 0 30px #b2cfce22;
 }
+.hero h2.hero-title-long {
+  font-size: 39px;
+  letter-spacing: 3px;
+}
 .hero-meta {
   display: flex;
   gap: 12px;
@@ -2770,13 +2774,19 @@ td small {
   }
 }
 @media (max-width: 750px) {
+  .hero h2.hero-title-long {
+    font-size: 31px;
+    letter-spacing: 2px;
+  }
   .sidebar {
+    visibility: hidden;
     transform: translateX(-100%);
     transition: transform 0.2s;
     width: 220px;
     padding: 30px 20px 18px;
   }
   .sidebar.open {
+    visibility: visible;
     transform: translateX(0);
   }
   .sidebar .brand {
@@ -3522,6 +3532,9 @@ td small {
   }
 }
 @media (max-width: 430px) {
+  .hero h2.hero-title-long {
+    font-size: 26px;
+  }
   .content {
     padding-left: 16px;
     padding-right: 16px;

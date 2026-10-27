@@ -47,6 +47,7 @@ export default function App() {
   const [user, setUser] = useState(null);
   const [error, setError] = useState('');
   const [view, setView] = useState('discover');
+  const [heroIndex, setHeroIndex] = useState(0);
   const [city, setCity] = useState(() => localStorage.getItem('frame-city') || 'Bengaluru');
   const [query, setQuery] = useState('');
   const [genre, setGenre] = useState('All movies');
@@ -131,7 +132,12 @@ export default function App() {
       setToast(e.message);
     }
   }
-  const hero = catalog?.movies.find((m) => m.id === picks[0]);
+  const hero = catalog?.movies.find((m) => m.id === [picks[0], picks[2], picks[3]][heroIndex]);
+  const heroCopy = [
+    ['Some journeys take you beyond the stars.', 'This one brings you back to what matters.'],
+    ['A city on the edge. A hero without limits.', 'Experience Gotham on the screen it deserves.'],
+    ['Your mind is the scene of the crime.', 'Dream a little bigger on the big screen.'],
+  ][heroIndex];
   if (!catalog)
     return (
       <div className="startup">
@@ -324,11 +330,19 @@ export default function App() {
                       The classics are back
                     </span>
                   </div>
-                  <section className="hero" aria-label="Featured film: Interstellar">
+                  <section className="hero" aria-label={`Featured film: ${hero.title}`}>
                     <img
                       className="hero-image"
-                      src="https://image.tmdb.org/t/p/original/xJHokMbljvjADYdit5fK5VQsXEG.jpg"
-                      alt="Interstellar's vast alien landscape"
+                      src={
+                        heroIndex === 0
+                          ? 'https://image.tmdb.org/t/p/original/xJHokMbljvjADYdit5fK5VQsXEG.jpg'
+                          : hero.poster
+                      }
+                      alt={
+                        heroIndex === 0
+                          ? "Interstellar's vast alien landscape"
+                          : `${hero.title} artwork`
+                      }
                       fetchPriority="high"
                     />
                     <div className="hero-shade" />
@@ -338,18 +352,22 @@ export default function App() {
                         BACK ON THE BIG SCREEN
                       </span>
                       <div className="hero-overline">A CHRISTOPHER NOLAN FILM</div>
-                      <h2>INTERSTELLAR</h2>
+                      <h2 className={heroIndex === 1 ? 'hero-title-long' : ''}>
+                        {hero.title.toUpperCase()}
+                      </h2>
                       <div className="hero-meta">
                         <Rating value={hero.rating} />
-                        <span>2014</span>
-                        <span>2h 49m</span>
-                        <span className="outline-tag">PG-13</span>
-                        <span>Sci-Fi · Adventure</span>
+                        <span>{hero.year}</span>
+                        <span>
+                          {Math.floor(hero.runtime / 60)}h {hero.runtime % 60}m
+                        </span>
+                        <span className="outline-tag">{hero.certificate}</span>
+                        <span>{hero.genres.slice(0, 2).join(' · ')}</span>
                       </div>
                       <p className="hero-description">
-                        Some journeys take you beyond the stars.
+                        {heroCopy[0]}
                         <br />
-                        This one brings you back to what matters.
+                        {heroCopy[1]}
                       </p>
                       <div className="hero-actions">
                         <button className="primary" onClick={() => setBooking(hero)}>
@@ -357,7 +375,7 @@ export default function App() {
                         </button>
                         <a
                           className="trailer-button"
-                          href="https://www.youtube.com/watch?v=zSWdZVtXT7E"
+                          href={`https://www.youtube.com/watch?v=${['zSWdZVtXT7E', 'EXeTwQWrcwY', 'YoHD9XEInc0'][heroIndex]}`}
                           target="_blank"
                           rel="noreferrer"
                         >
@@ -376,15 +394,16 @@ export default function App() {
                       </div>
                     </div>
                     <div className="hero-index">
-                      <span>01</span> / 03
+                      <span>{String(heroIndex + 1).padStart(2, '0')}</span> / 03
                     </div>
                     <div className="hero-selector">
                       {[picks[0], picks[2], picks[3]].map((id, i) => (
                         <button
                           key={id}
-                          className={i === 0 ? 'selected' : ''}
+                          className={i === heroIndex ? 'selected' : ''}
+                          aria-pressed={i === heroIndex}
                           aria-label={`Explore ${catalog.movies.find((m) => m.id === id).title}`}
-                          onClick={() => setBooking(catalog.movies.find((m) => m.id === id))}
+                          onClick={() => setHeroIndex(i)}
                         />
                       ))}
                     </div>

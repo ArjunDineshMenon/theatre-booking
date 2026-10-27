@@ -234,3 +234,35 @@ test('admin show cancellation refunds all demo bookings and clears holds', async
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM holds WHERE show_id=?').get(show).n, 0);
   assert.equal((await reserve(guest, ['A7'], show)).status, 409);
 });
+
+test('admin scheduling is validated, visible to customers, and supports single-use QR check-in', async () => {
+  const admin = client(),
+    guest = client();
+  const reg = await admin('/auth/register', 'POST', credentials());
+  db.prepare("UPDATE users SET role='admin' WHERE id=?").run(reg.body.user.id);
+  const input = {
+    movieId: movies[0].id,
+    city: 'Mumbai',
+    theatre: 'The Screening Room',
+    address: 'Test Screening Avenue',
+    screen: 12,
+    format: 'Dolby Atmos',
+    startsAt: new Date(Date.now() + 3600000).toISOString(),
+  };
+  assert.equal((await guest('/admin/shows', 'POST', input)).status, 403);
+  assert.equal((await admin('/admin/shows', 'POST', { ...input, screen: 99 })).status, 400);
+  const show = await admin('/admin/shows', 'POST', input);
+  assert.equal(show.status, 201);
+  const list = await guest(`/movies/${movies[0].id}/shows?city=Mumbai`);
+  assert.ok(list.body.some((s) => s.id === show.body.id));
+  const h = await reserve(guest, ['D12'], show.body.id);
+  const booking = await guest('/bookings', 'POST', order(h.body.id));
+  const payload = { reference: booking.body.id, token: booking.body.token };
+  assert.equal(
+    (await admin('/admin/check-in', 'POST', { ...payload, token: 'wrong' })).status,
+    400,
+  );
+  assert.equal((await admin('/admin/check-in', 'POST', payload)).status, 200);
+  assert.equal((await admin('/admin/check-in', 'POST', payload)).status, 409);
+  assert.equal((await guest(`/bookings/${booking.body.id}/cancel`, 'POST')).status, 409);
+});
