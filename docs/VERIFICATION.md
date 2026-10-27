@@ -7,6 +7,7 @@ Verified locally on 27 October 2026 using Node.js 22.23.3.
 - **Production smoke check passed** (`npm run smoke`): Express serves HTML and compiled JavaScript, API health, the 100-film catalog, SPA fallback and security headers.
 - **Formatting passed** (`npm run format:check`).
 - Dependency installation reported **0 known vulnerabilities**.
+- The first GitHub Actions run could not start a runner because GitHub reported: "The job was not started because recent account payments have failed or your spending limit needs to be increased." No workflow steps ran. Local verification passed; hosted CI remains unverified until the account billing/spending-limit issue is resolved. See [the Actions run](https://github.com/ArjunDineshMenon/theatre-booking/actions/runs/40492887494).
 
 ## Browser journey
 
