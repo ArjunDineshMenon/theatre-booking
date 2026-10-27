@@ -46,9 +46,14 @@ export function createApp(db) {
     const oldId = req.session.id; const newId = randomBytes(32).toString('hex'); const expiry = Date.now() + 30 * 86400000;
     transaction(db, () => {
       db.prepare('INSERT INTO sessions VALUES(?,?,?)').run(newId, userId, expiry);
-      db.prepare('UPDATE bookings SET session_id=?,user_id=COALESCE(user_id,?) WHERE session_id=?').run(newId, userId, oldId);
-      db.prepare('UPDATE holds SET session_id=? WHERE session_id=?').run(newId, oldId);
-      db.prepare('DELETE FROM sessions WHERE id=?').run(oldId);
+      if (!req.session.user_id || req.session.user_id === userId) {
+        db.prepare('UPDATE bookings SET session_id=?,user_id=COALESCE(user_id,?) WHERE session_id=?').run(newId, userId, oldId);
+        db.prepare('UPDATE holds SET session_id=? WHERE session_id=?').run(newId, oldId);
+        db.prepare('DELETE FROM sessions WHERE id=?').run(oldId);
+      } else {
+        db.prepare('DELETE FROM holds WHERE session_id=?').run(oldId);
+        db.prepare('UPDATE sessions SET expires=0 WHERE id=?').run(oldId);
+      }
     });
     res.cookie('frame_session', newId, { httpOnly: true, sameSite: 'lax', secure: process.env.NODE_ENV === 'production', maxAge: 30 * 86400000, path: '/' });
   };
