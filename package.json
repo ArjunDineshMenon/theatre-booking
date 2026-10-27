@@ -10,6 +10,7 @@
     "dev": "concurrently -k -n api,web -c cyan,magenta \"node --env-file-if-exists=.env --watch server/index.js\" \"vite --host 0.0.0.0\"",
     "build": "vite build",
     "start": "node --env-file-if-exists=.env server/index.js",
+    "smoke": "node scripts/smoke-production.js",
     "test": "node --test --test-concurrency=1 tests/*.test.js",
     "admin": "node --env-file-if-exists=.env scripts/make-admin.js",
     "catalog:refresh": "node scripts/import-catalog.js",
