@@ -1,4 +1,4 @@
-# FRAME — Great films. Your seat
+# FRAME — Great films Your seat
 
 A full-stack repertory cinema booking application with a React frontend, Express API and durable SQLite database. Includes 100 films from the **official IMDb Top 250 chart, observed on 27 October 2026**.
 
